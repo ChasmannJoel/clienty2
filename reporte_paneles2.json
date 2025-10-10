@@ -1,0 +1,109 @@
+[
+  {
+    "panel": "3",
+    "total_mensajes_hoy": 57,
+    "cargas_hoy": 27,
+    "porcentaje_carga": "47.4%",
+    "campañas": {
+      "B": 57
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "4",
+    "total_mensajes_hoy": 81,
+    "cargas_hoy": 23,
+    "porcentaje_carga": "28.4%",
+    "campañas": {
+      "A": 81
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "5",
+    "total_mensajes_hoy": 58,
+    "cargas_hoy": 23,
+    "porcentaje_carga": "39.7%",
+    "campañas": {
+      "A": 28,
+      "D": 10,
+      "B": 20
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "8",
+    "total_mensajes_hoy": 50,
+    "cargas_hoy": 15,
+    "porcentaje_carga": "30.0%",
+    "campañas": {
+      "A": 30,
+      "D": 20
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "9",
+    "total_mensajes_hoy": 16,
+    "cargas_hoy": 1,
+    "porcentaje_carga": "6.3%",
+    "campañas": {
+      "C": 14,
+      "D": 2
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "10",
+    "total_mensajes_hoy": 131,
+    "cargas_hoy": 53,
+    "porcentaje_carga": "40.5%",
+    "campañas": {
+      "B": 97,
+      "A": 34
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "11",
+    "total_mensajes_hoy": 25,
+    "cargas_hoy": 0,
+    "porcentaje_carga": "0.0%",
+    "campañas": {
+      "A": 11,
+      "F": 10,
+      "E": 4
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  },
+  {
+    "panel": "12",
+    "total_mensajes_hoy": 137,
+    "cargas_hoy": 29,
+    "porcentaje_carga": "21.2%",
+    "campañas": {
+      "D": 34,
+      "C": 27,
+      "B": 59,
+      "A": 16,
+      "SIN_CAMPAÑA": 1
+    },
+    "detalle_por_origen": [
+      "clientify"
+    ]
+  }
+]
